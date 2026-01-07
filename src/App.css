@@ -1,0 +1,69 @@
+/* App.css */
+:root {
+  font-family: 'Inter', 'Noto Sans KR', sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.header {
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  color: #38bdf8; /* 포인트 컬러 */
+}
+
+.hero {
+  margin-top: 10rem;
+}
+
+.title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 1.2rem;
+  color: #94a3b8;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #f8fafc;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  cursor: pointer;
+}
