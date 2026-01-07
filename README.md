@@ -2,9 +2,7 @@
 
 지식의 파편을 모아 나만의 기술 스택을 완성하는 곳, **Tech-Pick**의 프론트엔드입니다.
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=Netlify&logoColor=white"/>
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=Netlify&logoColor=white)
 
 ## 🔗 Deployment (Netlify)
 [![Netlify Status](https://api.netlify.com/api/v1/badges/본인배지ID/deploy-status)](https://app.netlify.com/sites/본인사이트명/deploys)
