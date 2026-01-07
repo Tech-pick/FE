@@ -5,8 +5,7 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=Netlify&logoColor=white)
 
 ## 🔗 Deployment (Netlify)
-[![Netlify Status](https://api.netlify.com/api/v1/badges/본인배지ID/deploy-status)](https://app.netlify.com/sites/본인사이트명/deploys)
-> 상단의 배지는 Netlify 배포 후 설정에서 가져올 수 있습니다.
+[![Netlify Status](https://api.netlify.com/api/v1/badges/5c4a23d9-951d-4343-a325-b2a2ac0976bb/deploy-status)](https://app.netlify.com/projects/tech-pick/deploys)
 
 ## 🏗 Project Architecture
 사용자 경험(UX)과 유지보수성을 고려하여 다음과 같은 구조로 관리합니다.
